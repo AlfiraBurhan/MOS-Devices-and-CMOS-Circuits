@@ -1,0 +1,21 @@
+{
+  "Na_cm3": 1e+17,
+  "tox_nm": 10,
+  "T_K": 300,
+  "ni_cm3": 10000000000.0,
+  "phiB_V": 0.4166850053263223,
+  "Vfb_V": 0.0,
+  "Vth_depletion_V": 1.3150327902929035,
+  "Cox_F_m2": 0.0034531332469920004,
+  "Wmax_nm": 103.811634929533,
+  "max_charge_error_relative_to_max_charge": 1.0390496281667536e-05,
+  "max_charge_relative_error_away_from_flatband": 1.0390496281667536e-05,
+  "max_gauss_integral_difference_normalized": 9.626407428888942e-06,
+  "max_cv_absolute_error_in_Cox": 0.00012105369280828354,
+  "mesh_doubling_Q_change_normalized": 7.792876014996341e-06,
+  "mesh_doubling_C_change_in_Cox": 1.8221377636677853e-06,
+  "domain_doubling_Q_change_normalized": 2.085631130371463e-06,
+  "sweep_halving_C_change_in_Cox": 0.00036883318017176124,
+  "max_bulk_field_V_m": 1.8370500243872174e-07,
+  "max_newton_iterations": 8
+}

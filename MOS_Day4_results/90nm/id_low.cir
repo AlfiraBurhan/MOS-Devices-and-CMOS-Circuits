@@ -1,0 +1,18 @@
+Day4 id_low
+.include "/content/MOS_Day4_results/90nm/ngspice_model.lib"
+.temp 27
+.options reltol=1e-5 abstol=1e-15 vntol=1e-7
+Vd d 0 0.05
+Vg g 0 0
+M1 d g 0 0 nmos W=1e-06 L=9e-08
+
+.control
+set noaskquit
+set wr_singlescale
+set numdgt=15
+dc Vg 0 1.2 0.0006
+let ids = -i(Vd)
+wrdata id_low.dat ids
+quit
+.endc
+.end

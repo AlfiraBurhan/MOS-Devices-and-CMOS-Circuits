@@ -1,0 +1,18 @@
+Day4 vtc
+.include "/content/MOS_Day4_results/45nm/ngspice_model.lib"
+.temp 27
+.options reltol=1e-5 abstol=1e-15 vntol=1e-7
+Vdd vdd 0 1.0
+Vin in 0 0
+Mn out in 0 0 nmos W=1e-06 L=4.5e-08
+Mp out in vdd vdd pmos W=2.5e-06 L=4.5e-08
+
+.control
+set noaskquit
+set wr_singlescale
+set numdgt=15
+dc Vin 0 1.0 0.00025
+wrdata vtc.dat v(out)
+quit
+.endc
+.end

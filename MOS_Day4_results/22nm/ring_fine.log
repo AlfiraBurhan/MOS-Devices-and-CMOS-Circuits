@@ -1,0 +1,23 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: day4 ring_fine
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Warning: toxe, toxp and dtox all given and toxe != toxp + dtox; dtox ignored.
+Using transient initial conditions
+ Reference value :  2.02801e-10
+ Reference value :  3.95779e-10
+ Reference value :  6.10290e-10
+ Reference value :  8.26187e-10
+ Reference value :  1.04102e-09
+ Reference value :  1.25880e-09
+ Reference value :  1.47045e-09
+ Reference value :  1.68439e-09
+ Reference value :  1.90029e-09
+No. of Data Rows : 25024
+ngspice-42 done
+
+Using SPARSE 1.3 as Direct Linear Solver

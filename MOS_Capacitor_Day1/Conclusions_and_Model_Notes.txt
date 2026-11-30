@@ -1,0 +1,26 @@
+MOS 电容 Day 1：结论
+
+条件：300 K、p 型 Si、SiO2，固定 phi_ms = -0.9 V，Qox = 0。
+
+1. 掺杂浓度 Na 增大时，阈值电压 Vth 升高。
+2. Na 增大时，最大耗尽宽度减小，Cmin/Cox 增大。
+3. 氧化层厚度 tox 增大时，Cox 减小，阈值电压 Vth 升高。
+4. tox 增大时，归一化的 Cmin/Cox 增大，但绝对电容 Cmin 减小。
+5. 低频反型电容趋近 Cox，高频近似曲线维持低电容平台。
+
+模型说明：
+- LF 使用经典一维 Poisson-Boltzmann 平衡电荷模型。
+- HF 使用多数载流子响应与最大耗尽宽度近似，
+  不是完整的频率相关小信号求解器。
+- Vth 和表格中的 Cmin 使用标准耗尽近似定义。
+- 假设直流反型已建立，不包含快速扫压引起的深耗尽。
+- 使用 Boltzmann 统计，忽略量子效应、界面陷阱、
+  漏电、串联电阻和多晶硅栅耗尽。
+- 2 nm 氧化层结果仅用于经典模型比较。
+- 掺杂扫描固定 phi_ms；固定真实金属材料时，
+  半导体功函数随掺杂改变，需要重新计算 phi_ms。
+
+参考：
+https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/42c863e2e1e9744ce6b797646a30e463_MIT6_012F09_lec09.pdf
+
+https://web.mit.edu/course/6/6.012/SPR98/www/lectures/S98_Lecture7.pdf

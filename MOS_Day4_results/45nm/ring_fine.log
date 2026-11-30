@@ -1,0 +1,25 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: day4 ring_fine
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using transient initial conditions
+ Reference value :  9.30363e-11
+ Reference value :  2.33447e-10
+ Reference value :  4.11007e-10
+ Reference value :  5.87850e-10
+ Reference value :  7.46068e-10
+ Reference value :  9.11449e-10
+ Reference value :  1.18132e-09
+ Reference value :  1.45324e-09
+ Reference value :  1.72249e-09
+ Reference value :  1.99421e-09
+ Reference value :  2.26694e-09
+ Reference value :  2.53794e-09
+No. of Data Rows : 25026
+ngspice-42 done
+
+Using SPARSE 1.3 as Direct Linear Solver

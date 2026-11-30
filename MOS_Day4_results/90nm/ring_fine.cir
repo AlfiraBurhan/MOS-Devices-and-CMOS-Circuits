@@ -1,0 +1,31 @@
+Day4 ring_fine
+.include "/content/MOS_Day4_results/90nm/ngspice_model.lib"
+.temp 27
+.options reltol=1e-5 abstol=1e-15 vntol=1e-7
+Vdd vdd 0 1.2
+Mn0 q0 q4 0 0 nmos W=1e-06 L=9e-08
+Mp0 q0 q4 vdd vdd pmos W=2.5e-06 L=9e-08
+C0 q0 0 1e-15
+Mn1 q1 q0 0 0 nmos W=1e-06 L=9e-08
+Mp1 q1 q0 vdd vdd pmos W=2.5e-06 L=9e-08
+C1 q1 0 1e-15
+Mn2 q2 q1 0 0 nmos W=1e-06 L=9e-08
+Mp2 q2 q1 vdd vdd pmos W=2.5e-06 L=9e-08
+C2 q2 0 1e-15
+Mn3 q3 q2 0 0 nmos W=1e-06 L=9e-08
+Mp3 q3 q2 vdd vdd pmos W=2.5e-06 L=9e-08
+C3 q3 0 1e-15
+Mn4 q4 q3 0 0 nmos W=1e-06 L=9e-08
+Mp4 q4 q3 vdd vdd pmos W=2.5e-06 L=9e-08
+C4 q4 0 1e-15
+.ic v(q0)=0 v(q1)=1.2 v(q2)=0 v(q3)=1.2 v(q4)=0
+
+.control
+set noaskquit
+set wr_singlescale
+set numdgt=15
+tran 1.9310380844e-13 4.82759521101e-09 0 1.9310380844e-13 uic
+wrdata ring_fine.dat v(q0)
+quit
+.endc
+.end

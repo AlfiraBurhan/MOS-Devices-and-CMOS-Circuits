@@ -1,0 +1,24 @@
+第4天：器件到电路
+
+PTM 为预测模型，不是真实工艺测量数据，也不是低温器件模型。本次温度为27°C。
+90 nm conventional 与45/22 nm HP 并非完全相同模型系列，不能把所有差异仅归因于节点。
+固定 Wn=1 μm，Wp/Wn=2.5；各节点 L=节点名义长度，Vdd=1.2/1.0/0.8 V。
+五级环振，每级驱动下一级及额外1 fF电容；包含模型固有电容，未添加互连模型。
+恒流阈值：Id=100 nA×W/L；Ion: Vgs=Vds=Vdd；Ioff: Vgs=0,Vds=Vdd。
+噪声容限：VOH=Vout(VIL)，VOL=Vout(VIH)，VIL/VIH处斜率=-1。
+环振舍弃约20个启动周期，稳定段测量超过20周期；另将最大时间步减半检查周期收敛。
+
+90 nm: Ion/W=1095.339 μA/μm; Ioff/W=46.27 nA/μm; DIBL=103.53 mV/V; Vm=0.5923 V; tpd=9.633 ps。
+45 nm: Ion/W=1331.822 μA/μm; Ioff/W=20.99 nA/μm; DIBL=146.55 mV/V; Vm=0.4981 V; tpd=5.102 ps。
+22 nm: Ion/W=1382.007 μA/μm; Ioff/W=121 nA/μm; DIBL=263.16 mV/V; Vm=0.4120 V; tpd=4.062 ps。
+90→45→22 nm 的 Ion/W：逐节点增加。
+90→45→22 nm 的 Ioff/W：不是单调变化。
+90→45→22 nm 的 单级延迟：逐节点降低。
+
+物理解释：Ion同时取决于供电、阈值、沟道长度、迁移率与速度饱和；不能仅由1/L推断。
+延迟可用 Cload×Vdd/Idrive 理解；节点缩小同时影响驱动电流和固有电容，固定额外电容也会影响趋势。
+较低阈值和较强漏端势垒调制可能增加Ioff；本次是不同模型及偏置的组合比较，不能据此证明唯一因果。
+Vm与P/N相对驱动能力有关；固定宽度比不保证所有节点Vm=Vdd/2。
+ngspice日志保留全部模型警告。若出现toxe/toxp/dtox不一致，模拟器按其提示忽略dtox；原卡不改写该参数。
+模型下载来源及SHA256见各节点model_manifest.json；兼容性处理见compatibility.txt。
+参考：https://mec.umn.edu/ptm ; https://ngspice.sourceforge.io/docs.html
